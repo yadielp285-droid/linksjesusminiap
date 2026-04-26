@@ -1,0 +1,11 @@
+/home/yadied/Escritorio/miniapp links.jesus/app/api/routers/analytics.py:17: FastAPIDeprecationWarning: `regex` has been deprecated, please use `pattern` instead
+  period: str = Query("7d", regex="^(7d|30d|90d|365d)$"),
+INFO:     Started server process [31232]
+INFO:     Waiting for application startup.
+Could not connect to Redis at redis://localhost:6379: Error 111 connecting to localhost:6379. Connect call failed ('127.0.0.1', 6379).. Caching and rate limiting will be disabled.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [31232]
